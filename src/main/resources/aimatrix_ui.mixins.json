@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.exmo.aimatrix_ui.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "aimatrix_ui.refmap.json",
+  "mixins": [
+    "CancleHudInit",
+
+    "PlayerKillerHandleMixin"
+
+  ],
+  "client": [
+    "ClientEventHandlerMixin",
+    "RPGHudHideItemMixin",
+    "SpectatorCantTeleportMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
